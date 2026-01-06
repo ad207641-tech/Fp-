@@ -12,7 +12,7 @@
 
     <!-- Section 1: Header -->
     <header class="header">
-      <h1>Your Name</h1>
+      <h1>Aayour Deloatche</h1>
       <h2>Fish Puzzle</h2>
       <p>Completed on: <strong>January 6, 2026</strong></p>
     </header>
@@ -37,16 +37,6 @@
       </div>
     </section>
 
-    <!-- Section 3: Explanation -->
-    <section class="info-section">
-      <h3>How This Works</h3>
-      <ul>
-        <li>CSS Grid is used for page layout</li>
-        <li>Flexbox is used to assemble the puzzle</li>
-        <li>The incorrect puzzle piece is hidden using <code>display: none</code></li>
-        <li>Images are stored in a dedicated image folder</li>
-      </ul>
-    </section>
 
   </main>
 
